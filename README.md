@@ -77,4 +77,3 @@ A full-stack job portal with job-seeker and employer workflows, applications, da
     <img src="https://grag.rodriaum.com/graph?username=i-am-hussain&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution and commit activity graph for the last 31 days" width="96%" />
   </a>
 </p>
-
