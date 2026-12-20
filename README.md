@@ -1,31 +1,73 @@
-<h1 align="center">Hi 👋, I'm Sahnawas Hussain</h1>
-<h3 align="center">A passionate MERN Stack developer from India.</h3>
+<h1 align="center">Hi, I'm Sahnawas Hussain 👋</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=i-am-hussain" alt="i-am-hussain" /></a> </p>
-
-- 🔭 I’m currently working on [Pathforge](https://ai-roadmap-generator-rho.vercel.app/)
-
-- 🌱 I’m currently learning **Software Development**
-
-- 👯 I’m looking to collaborate on [Pathforge](https://ai-roadmap-generator-rho.vercel.app/)
-
-- 👨‍💻 All of my projects are available at [https://i-am-hussain-portfolio.vercel.app/](https://i-am-hussain-portfolio.vercel.app/)
-
-- 💬 Ask me about **MERN Stack**
-
-- 📫 How to reach me **sahnawashussain98@gamil.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/i-am-hussain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="i-am-hussain" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sahnawas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sahnawas" height="30" width="40" /></a>
+<p align="center">
+  MERN stack developer building thoughtful, full-stack web products.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://i-am-hussain-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/i-am-hussain">LinkedIn</a> ·
+  <a href="https://www.leetcode.com/sahnawas">LeetCode</a> ·
+  <a href="mailto:sahnawashussain98@gmail.com">Email</a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=i-am-hussain&show_icons=true&locale=en&layout=compact" alt="i-am-hussain" /></p>
+## 👨‍💻 About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=i-am-hussain&show_icons=true&locale=en" alt="i-am-hussain" /></p>
+- Based in Bhopal, India.
+- I build end-to-end web apps with React, Next.js, Node.js, Express, and MongoDB.
+- Currently exploring real-time apps with Socket.IO and interactive 3D experiences.
+- Open to interesting projects and collaborations.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=i-am-hussain&" alt="i-am-hussain" /></p>
+## 🧰 Tech stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
+![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=fff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=fff)
+
+## 🚀 Featured projects
+
+### [PathForge](https://github.com/i-am-hussain/ai-roadmap-generator) · [Live demo](https://ai-roadmap-generator-rho.vercel.app)
+
+An AI-powered learning roadmap and career-transition planner with saved plans and PDF or Markdown exports. Built with Next.js, React, TypeScript, Clerk, and MongoDB.
+
+### [Drivea](https://github.com/i-am-hussain/DRIVEA) · [Live demo](https://drivea-coral.vercel.app)
+
+A MERN cloud-storage app with nested folders, file sharing, storage quotas, and a responsive file browser.
+
+### [MediBook](https://github.com/i-am-hussain/Hospital-management-system) · [Live demo](https://hospital-management-system-gules-ten.vercel.app)
+
+A hospital-management system for handling patients, doctors, appointments, prescriptions, and billing.
+
+### [JobNest](https://github.com/i-am-hussain/Job-Portal-App) · [Live demo](https://job-portal-app-blond.vercel.app)
+
+A full-stack job portal with job-seeker and employer workflows, applications, dashboards, and resume uploads.
+
+## 📊 GitHub analytics
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fi-am-hussain&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;logo=github&amp;color=181717&amp;style=flat-square" alt="Public repository count" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api?username=i-am-hussain&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub statistics, including stars earned and commits" width="49%" />
+  </a>
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img src="https://streak-stats.demolab.com?user=i-am-hussain&amp;theme=tokyonight&amp;hide_border=true" alt="Current and longest GitHub contribution streak" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=i-am-hussain&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution and commit activity graph for the last 31 days" width="96%" />
+  </a>
+</p>
