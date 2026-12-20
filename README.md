@@ -67,7 +67,14 @@ A full-stack job portal with job-seeker and employer workflows, applications, da
 </p>
 
 <p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=i-am-hussain&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution and commit activity graph for the last 31 days" width="96%" />
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=i-am-hussain&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used programming languages across public GitHub repositories" height="180" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/rodriaum/github-readme-activity-graph">
+    <img src="https://grag.rodriaum.com/graph?username=i-am-hussain&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution and commit activity graph for the last 31 days" width="96%" />
+  </a>
+</p>
+
