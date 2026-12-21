@@ -1,4 +1,5 @@
 ![logo](https://github.com/i-am-hussain/i-am-hussain/blob/main/Banner.png)
+
 <h1 align="center">Hi, I'm Sahnawas Hussain 👋</h1>
 
 <p align="center">
@@ -6,10 +7,21 @@
 </p>
 
 <p align="center">
-  <a href="https://i-am-hussain-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/i-am-hussain">LinkedIn</a> ·
-  <a href="https://www.leetcode.com/sahnawas">LeetCode</a> ·
-  <a href="mailto:sahnawashussain98@gmail.com">Email</a>
+  <a href="https://i-am-hussain-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  ·
+  <a href="https://linkedin.com/in/i-am-hussain">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  ·
+  <a href="https://www.leetcode.com/sahnawas">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  ·
+  <a href="mailto:sahnawashussain98@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ## 👨‍💻 About me
